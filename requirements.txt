@@ -5,3 +5,4 @@ psycopg2-binary==2.9.9
 python-dotenv==1.0.1
 cloudinary==1.41.0
 PyJWT==2.8.0
+gunicorn
